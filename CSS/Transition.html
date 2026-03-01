@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 100px;
+            width: 100px;
+            background-color: brown;
+            border: 2px solid ;
+            position: relative;
+            top: 100px;
+            left: 100px;
+            /* transition-property: all;
+            transition-duration: 2s;
+            transition-timing-function: ease-in;
+            transition-delay: 1s; */
+            transition: font-size 2s ease-in 1s;
+            /* transform: rotate(45deg); */
+            /* transform: scale(2); */
+
+            /* animation-name: colorAnimate;
+            animation-duration: 2s;
+            animation-timing-function: ease-in;
+            animation-direction: reverse;
+            animation-iteration-count: infinite; */
+            /* animation: colorAnimate 2s linear infinite alternate-reverse; */
+        }
+        @keyframes colorAnimate{
+            from{ left: 0px;
+            background-color: aqua;}
+            to{left: 200px;
+            background-color: red;}
+        }
+        div:hover{
+            background-color: aqua;
+            color: white;
+            font-size: 20px;
+            /* transform: rotate(360deg); */
+            /* transition: 3s;
+            transform: translate(200px ,300px); */
+            /* transform: skew(90deg); */
+        
+           
+        }
+        /* div:active{
+            background-color: palevioletred;
+        } */
+
+
+    </style>
+</head>
+<body>
+    <div>I Can do it</div>
+</body>
+</html>

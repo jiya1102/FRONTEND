@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        #container{
+            width: 100%;
+            height: 50px;
+            background-color: black;
+            display: flex;
+             justify-content: space-between;
+            align-items: center;
+            
+        }
+        #box{
+            display: flex;
+            /* background-color: red; */
+            justify-content: space-between;
+            width: 300px;
+
+        }
+        a{
+            color: white;
+           text-decoration: none;
+            
+        }
+        a:hover{
+          color: red;
+        }
+        button{
+            background-color: yellow;  
+            color: black;
+            width: 50px;
+            height: 30px;
+            border-radius: 21px;
+        }
+        @media screen and (max-width:500px) {
+            #container{
+                display: flex;
+                flex-direction: column;
+                height: auto;
+
+            }
+            #box{
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+        </style>
+</head>
+<body>
+    <div id="container">
+        <a>Home</a>
+       <div id="box">
+        <a href="About.html">About</a>
+        <a>Contact</a>
+        <a>Help</a>
+       </div>
+        <button>Login</button>
+    </div>
+</body>
+</html>
